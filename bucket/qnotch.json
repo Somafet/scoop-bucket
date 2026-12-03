@@ -1,13 +1,13 @@
 {
-    "version": "0.12.0",
+    "version": "0.13.0",
     "description": "A small notch at the top of your desktop for music, system stats, files, clipboard history, and coding agents. Hover it to open the panel.",
     "homepage": "https://qnot.ch",
     "license": "MIT",
     "notes": "QNotch can also update itself from Settings, About. Run `qnotch usage --json` or `qnotch agents --json` while it runs.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Somafet/qnotch/releases/download/v0.12.0/QNotch-self-contained.zip",
-            "hash": "bae7a84115b0695ab737caac8826d40177fdea307915bf78be8fcc4cee3f2e39"
+            "url": "https://github.com/Somafet/qnotch/releases/download/v0.13.0/QNotch-self-contained.zip",
+            "hash": "8e3fd61332137e901a002d99d2f9b32c8886a157cc8a98e90881edea5e964234"
         }
     },
     "bin": [
